@@ -27,6 +27,8 @@ In `@interface` declarations, there should be one space between: the subclass na
     @interface ORKProtocolAdoptingClass : NSObject<ORKProtocolA, ORKProtocolB>
     @interface ORKProtocolAdoptingClass : NSObject <ORKProtocolA,ORKProtocolB>
 
+---
+
 In `@property` declarations, there should be one space between: the `@property` keyword; the property attributes section; any property attributes; the property type; and the pointer asterisk.
 
     // DO
@@ -37,7 +39,9 @@ In `@property` declarations, there should be one space between: the `@property` 
     @property(nonatomic, weak) UIView <DelegateProtocol> *delegate;
     @property (nonatomic, weak) UIView<DelegateProtocol>*delegate;
 
-In method declarations, there should be one space between: the `-` or `+` character and the `(returnType)`; an argument type and its pointer asterisk.
+---
+
+In *method* declarations, there should be one space between: the `-` or `+` character and the `(returnType)`; an argument type and its pointer asterisk.
 
     // DO
     - (void)doSomethingWithString:(NSString *)string number:(NSNumber *)number
