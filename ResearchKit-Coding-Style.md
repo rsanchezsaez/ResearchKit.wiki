@@ -241,7 +241,7 @@ When declaring pointers, there should be a space between the asterisk and the va
 
 #### 2.2. Forward Declarations
 
-Use one line for each forward declarations (and order them alphabetically):
+Use one line for each forward declarations:
 
     // DO
     @protocol forwardProtocol;
@@ -252,8 +252,6 @@ Use one line for each forward declarations (and order them alphabetically):
     // DON'T
     @protocol forwardProtocol, anotherProtocol;
     @class aClass, anotherClass, yetAnotherClass;
-
-This approach makes it easier to add new ones, spot duplicates, and remove unneeded needed ones.
 
 
 #### 2.3. Dot Notation
