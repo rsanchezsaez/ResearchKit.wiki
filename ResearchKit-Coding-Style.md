@@ -156,6 +156,8 @@ Use exactly one empty line to separate:
 - The closing bracket of the last *method definition* and the *`@end` keyword*.
 - The *`@param` section* and the *`@return` line* in a *[HeaderDoc](https://developer.apple.com/library/mac/documentation/DeveloperTools/Conceptual/HeaderDoc/intro/intro.html) comment*.
 
+*Header* and *implementation* files must have one, and only one, trailing empty line.
+
 Do not use empty lines to separate:
 - *Forward declarations* from other contiguous *forward declarations*.
 - A *HeaderDoc comment* from its related *class* or *method*.
