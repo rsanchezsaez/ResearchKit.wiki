@@ -160,6 +160,7 @@ Do not use empty lines to separate:
 - *Forward declarations* from other contiguous *forward declarations*.
 - A *HeaderDoc comment* from its related *class* or *method*.
 - Contiguous *`@param` lines* within the same *HeaderDoc comment*.
+- Last statement in a method definition and its closing bracket.
 
 Note that *forward declarations* should appear before any *class HeaderDoc comment*.
 
